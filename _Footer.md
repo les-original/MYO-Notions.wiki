@@ -1,1 +1,1 @@
-MYO Notions is an open-source project from [LES ORIGINAL](https://www.github.com/lesoriginal)
+MYO Notions is an open-source project by [LES ORIGINAL](https://www.github.com/lesoriginal)
