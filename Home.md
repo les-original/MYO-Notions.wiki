@@ -19,6 +19,7 @@ There's a few different ways to help this project grow!
 - Introduce a new idea or design
 
 ## Links
-[Notion](https://www.notion.so/marcsist/MYO-Notions-6e98b11a9ec54a45b88b3f215b6a5233/)  
-[GitHub (you are here)](https://www.github.com/les-original/myo-notions)  
+[Notion](https://www.notion.so/lesoriginal/MYO-Notions-4cd3c49e37a248c3831b81215cc979fc/)  
+[GitHub (you are here)](https://www.github.com/les-original/myo-notions)
 [Prusaprinters.org](https://www.prusaprinters.org/social/100188-les-original/collections/45345)
+[Les Original](https://www.lesoriginal.com)
